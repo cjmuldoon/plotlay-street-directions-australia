@@ -1,4 +1,4 @@
-# Which way do Australia's cities face?
+# Which way Australia's cities face
 
 The streets within 1 km of eight Australian city centres, as a rose of street length by compass bearing, and how close each layout is to a grid. **Live version, with a map of every city's streets:** [getplotlay.com/showcase/street-directions-australia](https://www.getplotlay.com/showcase/street-directions-australia/)
 
