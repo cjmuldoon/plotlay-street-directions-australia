@@ -20,7 +20,7 @@ Geoff Boeing's, from his OSMnx library and his 2019 paper, *Urban spatial order:
 - **Entropy**: the Shannon entropy H of the bins' shares. A perfect grid fills four bins (H = ln 4); streets running every way alike fill all 36 (H = ln 36). Normalised: (H − ln 4) / (ln 36 − ln 4). Boeing's orientation order is 1 minus its square.
 - **On its grid**: the share of street length in the four bins of the city's own grid, its rotation found in 10° steps.
 
-Plotlay weights by length and follows curved streets piece by piece; OSMnx by default counts each street between junctions once, from end to end. The ranking is the same idea, the numbers not identical.
+Plotlay weights by length and follows curved streets piece by piece; OSMnx by default counts each street between junctions once, from end to end. The ranking is the same idea, and the numbers sit close, with small differences.
 
 ## The answer
 
@@ -28,12 +28,12 @@ Plotlay weights by length and follows curved streets piece by piece; OSMnx by de
 |---|---|---:|---:|---:|---:|---:|
 | Adelaide | Victoria Square | 60.5 | 0.16 | 0.97 | 94% (north) | 94% |
 | Melbourne | Bourke and Elizabeth streets | 64.5 | 0.40 | 0.84 | 78% (20° west of north) | 2% |
-| Darwin | Smith Street Mall | 27.0 | 0.65 | 0.58 | 57% (40° east of north) | 3% |
+| Darwin | Smith Street Mall | 27.0 | 0.64 | 0.58 | 57% (40° east of north) | 3% |
 | Perth | Forrest Place | 55.7 | 0.65 | 0.57 | 42% (20° east of north) | 5% |
 | Hobart | Franklin Square | 39.7 | 0.77 | 0.40 | 47% (40° east of north) | 7% |
-| Brisbane | King George Square | 45.8 | 0.85 | 0.27 | 38% (40° west of north) | 4% |
+| Brisbane | King George Square | 45.8 | 0.86 | 0.27 | 38% (40° west of north) | 4% |
 | Sydney | Town Hall | 57.8 | 0.86 | 0.27 | 34% (10° east of north) | 16% |
-| Canberra | City Hill | 41.0 | 0.89 | 0.21 | 28% (10° east of north) | 8% |
+| Canberra | City Hill | 41.0 | 0.89 | 0.21 | 29% (10° east of north) | 8% |
 
 ## Further out: within 5 km
 
@@ -41,11 +41,11 @@ Plotlay weights by length and follows curved streets piece by piece; OSMnx by de
 |---|---:|---:|
 | Adelaide | 0.16 | 0.60 |
 | Melbourne | 0.40 | 0.78 |
-| Darwin | 0.65 | 0.93 |
+| Darwin | 0.64 | 0.93 |
 | Perth | 0.65 | 0.89 |
 | Hobart | 0.77 | 0.99 |
-| Brisbane | 0.85 | 0.88 |
-| Sydney | 0.86 | 0.95 |
+| Brisbane | 0.86 | 0.88 |
+| Sydney | 0.86 | 0.96 |
 | Canberra | 0.89 | 0.97 |
 
 ## Read it carefully
