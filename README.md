@@ -29,7 +29,7 @@ Plotlay weights by length and follows curved streets piece by piece; OSMnx by de
 | Adelaide | Victoria Square | 60.5 | 0.16 | 0.97 | 94% (north) | 94% |
 | Melbourne | Bourke and Elizabeth streets | 64.5 | 0.40 | 0.84 | 78% (20° west of north) | 2% |
 | Darwin | Smith Street Mall | 27.0 | 0.64 | 0.58 | 57% (40° east of north) | 3% |
-| Perth | Forrest Place | 55.7 | 0.65 | 0.57 | 42% (20° east of north) | 5% |
+| Perth | Forrest Place | 55.7 | 0.65 | 0.58 | 42% (20° east of north) | 5% |
 | Hobart | Franklin Square | 39.7 | 0.77 | 0.40 | 47% (40° east of north) | 7% |
 | Brisbane | King George Square | 45.8 | 0.86 | 0.27 | 38% (40° west of north) | 4% |
 | Sydney | Town Hall | 57.8 | 0.86 | 0.27 | 34% (10° east of north) | 16% |
